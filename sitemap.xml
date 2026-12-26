@@ -24,4 +24,12 @@
     <loc>https://drivekeep.de/impressum_en.html</loc>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://drivekeep.de/terms.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://drivekeep.de/terms_en.html</loc>
+    <priority>0.6</priority>
+  </url>
 </urlset>
